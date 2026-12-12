@@ -1,0 +1,1091 @@
+[
+  {
+    "id": "walking_slow",
+    "name": "Yürüyüş - yavaş tempo",
+    "category": "Yürüyüş",
+    "met": 2.8,
+    "caloriesPerHour70Kg": 196,
+    "intensity": "light",
+    "keywords": ["yürüyüş", "yavas yuruyus", "hafif yürüyüş", "walking"]
+  },
+  {
+    "id": "walking_moderate",
+    "name": "Yürüyüş - orta tempo",
+    "category": "Yürüyüş",
+    "met": 3.8,
+    "caloriesPerHour70Kg": 266,
+    "intensity": "moderate",
+    "keywords": ["yürüyüş", "orta tempo", "walking", "normal yürüyüş"]
+  },
+  {
+    "id": "walking_brisk",
+    "name": "Yürüyüş - tempolu",
+    "category": "Yürüyüş",
+    "met": 4.8,
+    "caloriesPerHour70Kg": 336,
+    "intensity": "moderate",
+    "keywords": ["tempolu yürüyüş", "hızlı yürüyüş", "brisk walking"]
+  },
+  {
+    "id": "walking_very_brisk",
+    "name": "Yürüyüş - çok tempolu",
+    "category": "Yürüyüş",
+    "met": 5.5,
+    "caloriesPerHour70Kg": 385,
+    "intensity": "moderate",
+    "keywords": ["çok tempolu yürüyüş", "hızlı yürüyüş", "walking fast"]
+  },
+  {
+    "id": "walking_uphill",
+    "name": "Yokuş yukarı yürüyüş",
+    "category": "Yürüyüş",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["yokuş", "yokuş yürüyüş", "uphill walking"]
+  },
+  {
+    "id": "walking_dog",
+    "name": "Köpek gezdirme",
+    "category": "Yürüyüş",
+    "met": 3.0,
+    "caloriesPerHour70Kg": 210,
+    "intensity": "moderate",
+    "keywords": ["köpek gezdirme", "dog walking", "yürüyüş"]
+  },
+  {
+    "id": "hiking_general",
+    "name": "Doğa yürüyüşü / hiking",
+    "category": "Yürüyüş",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["hiking", "doğa yürüyüşü", "trekking", "orman yürüyüşü"]
+  },
+  {
+    "id": "backpacking",
+    "name": "Sırt çantasıyla doğa yürüyüşü",
+    "category": "Yürüyüş",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["backpacking", "sırt çantası", "trekking", "kamp yürüyüşü"]
+  },
+  {
+    "id": "stair_climbing",
+    "name": "Merdiven çıkma",
+    "category": "Yürüyüş",
+    "met": 6.8,
+    "caloriesPerHour70Kg": 476,
+    "intensity": "vigorous",
+    "keywords": ["merdiven", "merdiven çıkma", "stair climbing"]
+  },
+  {
+    "id": "jogging_general",
+    "name": "Jogging - genel",
+    "category": "Koşu",
+    "met": 7.5,
+    "caloriesPerHour70Kg": 525,
+    "intensity": "vigorous",
+    "keywords": ["jogging", "hafif koşu", "koşu"]
+  },
+  {
+    "id": "running_8_kmh",
+    "name": "Koşu - yaklaşık 8 km/saat",
+    "category": "Koşu",
+    "met": 8.5,
+    "caloriesPerHour70Kg": 595,
+    "intensity": "vigorous",
+    "keywords": ["koşu", "8 km", "running", "hafif koşu"]
+  },
+  {
+    "id": "running_10_kmh",
+    "name": "Koşu - yaklaşık 10 km/saat",
+    "category": "Koşu",
+    "met": 9.3,
+    "caloriesPerHour70Kg": 651,
+    "intensity": "vigorous",
+    "keywords": ["koşu", "10 km", "running"]
+  },
+  {
+    "id": "running_11_kmh",
+    "name": "Koşu - yaklaşık 11 km/saat",
+    "category": "Koşu",
+    "met": 10.5,
+    "caloriesPerHour70Kg": 735,
+    "intensity": "vigorous",
+    "keywords": ["koşu", "11 km", "running fast"]
+  },
+  {
+    "id": "running_12_kmh",
+    "name": "Koşu - yaklaşık 12 km/saat",
+    "category": "Koşu",
+    "met": 11.5,
+    "caloriesPerHour70Kg": 805,
+    "intensity": "vigorous",
+    "keywords": ["koşu", "12 km", "hızlı koşu"]
+  },
+  {
+    "id": "running_14_kmh",
+    "name": "Koşu - yaklaşık 14 km/saat",
+    "category": "Koşu",
+    "met": 12.8,
+    "caloriesPerHour70Kg": 896,
+    "intensity": "vigorous",
+    "keywords": ["koşu", "14 km", "çok hızlı koşu"]
+  },
+  {
+    "id": "running_stairs",
+    "name": "Merdivende koşu",
+    "category": "Koşu",
+    "met": 15.0,
+    "caloriesPerHour70Kg": 1050,
+    "intensity": "vigorous",
+    "keywords": ["merdiven koşu", "stair running", "koşu"]
+  },
+  {
+    "id": "running_cross_country",
+    "name": "Arazi koşusu",
+    "category": "Koşu",
+    "met": 9.0,
+    "caloriesPerHour70Kg": 630,
+    "intensity": "vigorous",
+    "keywords": ["arazi koşusu", "trail running", "cross country"]
+  },
+  {
+    "id": "cycling_leisure",
+    "name": "Bisiklet - hafif tempo",
+    "category": "Bisiklet",
+    "met": 4.0,
+    "caloriesPerHour70Kg": 280,
+    "intensity": "moderate",
+    "keywords": ["bisiklet", "hafif bisiklet", "cycling"]
+  },
+  {
+    "id": "cycling_moderate",
+    "name": "Bisiklet - orta tempo",
+    "category": "Bisiklet",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["bisiklet", "orta tempo bisiklet", "cycling"]
+  },
+  {
+    "id": "cycling_fast",
+    "name": "Bisiklet - hızlı tempo",
+    "category": "Bisiklet",
+    "met": 10.0,
+    "caloriesPerHour70Kg": 700,
+    "intensity": "vigorous",
+    "keywords": ["bisiklet", "hızlı bisiklet", "cycling fast"]
+  },
+  {
+    "id": "cycling_mountain_general",
+    "name": "Dağ bisikleti - genel",
+    "category": "Bisiklet",
+    "met": 8.5,
+    "caloriesPerHour70Kg": 595,
+    "intensity": "vigorous",
+    "keywords": ["dağ bisikleti", "mountain bike", "bisiklet"]
+  },
+  {
+    "id": "stationary_bike_light",
+    "name": "Kondisyon bisikleti - hafif tempo",
+    "category": "Bisiklet",
+    "met": 3.5,
+    "caloriesPerHour70Kg": 245,
+    "intensity": "moderate",
+    "keywords": ["kondisyon bisikleti", "stationary bike", "spor bisikleti"]
+  },
+  {
+    "id": "stationary_bike_moderate",
+    "name": "Kondisyon bisikleti - orta tempo",
+    "category": "Bisiklet",
+    "met": 6.8,
+    "caloriesPerHour70Kg": 476,
+    "intensity": "vigorous",
+    "keywords": ["kondisyon bisikleti", "stationary bike", "bisiklet"]
+  },
+  {
+    "id": "stationary_bike_vigorous",
+    "name": "Kondisyon bisikleti - yüksek tempo",
+    "category": "Bisiklet",
+    "met": 8.8,
+    "caloriesPerHour70Kg": 616,
+    "intensity": "vigorous",
+    "keywords": ["kondisyon bisikleti", "yüksek tempo bisiklet", "stationary bike"]
+  },
+  {
+    "id": "spinning",
+    "name": "Spinning / RPM dersi",
+    "category": "Bisiklet",
+    "met": 9.0,
+    "caloriesPerHour70Kg": 630,
+    "intensity": "vigorous",
+    "keywords": ["spinning", "rpm", "spin bike", "bisiklet dersi"]
+  },
+  {
+    "id": "weight_training_light",
+    "name": "Ağırlık antrenmanı - hafif",
+    "category": "Kuvvet",
+    "met": 3.0,
+    "caloriesPerHour70Kg": 210,
+    "intensity": "moderate",
+    "keywords": ["ağırlık", "fitness", "hafif ağırlık", "weight training"]
+  },
+  {
+    "id": "weight_training_general",
+    "name": "Ağırlık antrenmanı - genel",
+    "category": "Kuvvet",
+    "met": 3.5,
+    "caloriesPerHour70Kg": 245,
+    "intensity": "moderate",
+    "keywords": ["ağırlık", "fitness", "gym", "weight training"]
+  },
+  {
+    "id": "weight_training_vigorous",
+    "name": "Ağırlık antrenmanı - yüksek efor",
+    "category": "Kuvvet",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["ağırlık", "yoğun ağırlık", "fitness", "gym"]
+  },
+  {
+    "id": "bodyweight_moderate",
+    "name": "Vücut ağırlığı egzersizi - orta tempo",
+    "category": "Kuvvet",
+    "met": 3.8,
+    "caloriesPerHour70Kg": 266,
+    "intensity": "moderate",
+    "keywords": ["vücut ağırlığı", "şınav", "mekik", "bodyweight"]
+  },
+  {
+    "id": "bodyweight_vigorous",
+    "name": "Vücut ağırlığı egzersizi - yüksek tempo",
+    "category": "Kuvvet",
+    "met": 7.5,
+    "caloriesPerHour70Kg": 525,
+    "intensity": "vigorous",
+    "keywords": ["vücut ağırlığı", "şınav", "burpee", "bodyweight"]
+  },
+  {
+    "id": "circuit_training_moderate",
+    "name": "Circuit training - orta tempo",
+    "category": "Kuvvet",
+    "met": 5.0,
+    "caloriesPerHour70Kg": 350,
+    "intensity": "moderate",
+    "keywords": ["circuit", "devre antrenmanı", "fitness"]
+  },
+  {
+    "id": "circuit_training_vigorous",
+    "name": "Circuit training - yüksek tempo",
+    "category": "Kuvvet",
+    "met": 7.5,
+    "caloriesPerHour70Kg": 525,
+    "intensity": "vigorous",
+    "keywords": ["circuit", "yoğun circuit", "devre antrenmanı"]
+  },
+  {
+    "id": "crossfit_general",
+    "name": "CrossFit - genel",
+    "category": "Kuvvet",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["crossfit", "fonksiyonel antrenman", "wod"]
+  },
+  {
+    "id": "kettlebell_training",
+    "name": "Kettlebell antrenmanı",
+    "category": "Kuvvet",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["kettlebell", "fitness", "kuvvet"]
+  },
+  {
+    "id": "functional_training",
+    "name": "Fonksiyonel antrenman",
+    "category": "Kuvvet",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["fonksiyonel", "functional training", "fitness"]
+  },
+  {
+    "id": "aerobics_low_impact",
+    "name": "Aerobik - düşük etkili",
+    "category": "Kondisyon",
+    "met": 5.0,
+    "caloriesPerHour70Kg": 350,
+    "intensity": "moderate",
+    "keywords": ["aerobik", "low impact", "kardiyo"]
+  },
+  {
+    "id": "aerobics_general",
+    "name": "Aerobik - genel",
+    "category": "Kondisyon",
+    "met": 7.3,
+    "caloriesPerHour70Kg": 511,
+    "intensity": "vigorous",
+    "keywords": ["aerobik", "kardiyo", "aerobics"]
+  },
+  {
+    "id": "step_aerobics_low",
+    "name": "Step aerobik - düşük tempo",
+    "category": "Kondisyon",
+    "met": 6.5,
+    "caloriesPerHour70Kg": 455,
+    "intensity": "vigorous",
+    "keywords": ["step", "step aerobik", "kardiyo"]
+  },
+  {
+    "id": "step_aerobics_high",
+    "name": "Step aerobik - yüksek tempo",
+    "category": "Kondisyon",
+    "met": 9.5,
+    "caloriesPerHour70Kg": 665,
+    "intensity": "vigorous",
+    "keywords": ["step", "step aerobik", "yoğun kardiyo"]
+  },
+  {
+    "id": "elliptical_moderate",
+    "name": "Eliptik bisiklet - orta tempo",
+    "category": "Kondisyon",
+    "met": 5.0,
+    "caloriesPerHour70Kg": 350,
+    "intensity": "moderate",
+    "keywords": ["eliptik", "elliptical", "kardiyo"]
+  },
+  {
+    "id": "elliptical_vigorous",
+    "name": "Eliptik bisiklet - yüksek tempo",
+    "category": "Kondisyon",
+    "met": 9.0,
+    "caloriesPerHour70Kg": 630,
+    "intensity": "vigorous",
+    "keywords": ["eliptik", "elliptical", "yoğun kardiyo"]
+  },
+  {
+    "id": "rowing_machine_moderate",
+    "name": "Kürek ergometresi - orta tempo",
+    "category": "Kondisyon",
+    "met": 5.0,
+    "caloriesPerHour70Kg": 350,
+    "intensity": "moderate",
+    "keywords": ["kürek", "rowing", "ergometre"]
+  },
+  {
+    "id": "rowing_machine_vigorous",
+    "name": "Kürek ergometresi - yüksek tempo",
+    "category": "Kondisyon",
+    "met": 7.3,
+    "caloriesPerHour70Kg": 511,
+    "intensity": "vigorous",
+    "keywords": ["kürek", "rowing", "yoğun kürek"]
+  },
+  {
+    "id": "jump_rope_slow",
+    "name": "İp atlama - yavaş tempo",
+    "category": "Kondisyon",
+    "met": 8.8,
+    "caloriesPerHour70Kg": 616,
+    "intensity": "vigorous",
+    "keywords": ["ip atlama", "jump rope", "skipping"]
+  },
+  {
+    "id": "jump_rope_general",
+    "name": "İp atlama - genel",
+    "category": "Kondisyon",
+    "met": 11.0,
+    "caloriesPerHour70Kg": 770,
+    "intensity": "vigorous",
+    "keywords": ["ip atlama", "jump rope", "kardiyo"]
+  },
+  {
+    "id": "jump_rope_fast",
+    "name": "İp atlama - hızlı tempo",
+    "category": "Kondisyon",
+    "met": 12.3,
+    "caloriesPerHour70Kg": 861,
+    "intensity": "vigorous",
+    "keywords": ["ip atlama", "hızlı ip atlama", "jump rope fast"]
+  },
+  {
+    "id": "hiit_moderate",
+    "name": "HIIT - orta efor",
+    "category": "Kondisyon",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["hiit", "interval", "kardiyo"]
+  },
+  {
+    "id": "hiit_vigorous",
+    "name": "HIIT - yüksek efor",
+    "category": "Kondisyon",
+    "met": 11.0,
+    "caloriesPerHour70Kg": 770,
+    "intensity": "vigorous",
+    "keywords": ["hiit", "yüksek yoğunluk", "interval"]
+  },
+  {
+    "id": "stretching_general",
+    "name": "Esneme / stretching",
+    "category": "Mobilite",
+    "met": 2.3,
+    "caloriesPerHour70Kg": 161,
+    "intensity": "light",
+    "keywords": ["esneme", "stretching", "mobilite"]
+  },
+  {
+    "id": "mobility_training",
+    "name": "Mobilite çalışması",
+    "category": "Mobilite",
+    "met": 2.5,
+    "caloriesPerHour70Kg": 175,
+    "intensity": "light",
+    "keywords": ["mobilite", "mobility", "esneme"]
+  },
+  {
+    "id": "yoga_general",
+    "name": "Yoga - genel",
+    "category": "Mobilite",
+    "met": 2.3,
+    "caloriesPerHour70Kg": 161,
+    "intensity": "light",
+    "keywords": ["yoga", "hafif yoga", "mobilite"]
+  },
+  {
+    "id": "hatha_yoga",
+    "name": "Hatha yoga",
+    "category": "Mobilite",
+    "met": 2.5,
+    "caloriesPerHour70Kg": 175,
+    "intensity": "light",
+    "keywords": ["hatha yoga", "yoga"]
+  },
+  {
+    "id": "power_yoga",
+    "name": "Power yoga",
+    "category": "Mobilite",
+    "met": 4.0,
+    "caloriesPerHour70Kg": 280,
+    "intensity": "moderate",
+    "keywords": ["power yoga", "yoga", "dinamik yoga"]
+  },
+  {
+    "id": "pilates_general",
+    "name": "Pilates - genel",
+    "category": "Mobilite",
+    "met": 2.8,
+    "caloriesPerHour70Kg": 196,
+    "intensity": "light",
+    "keywords": ["pilates", "mat pilates", "mobilite"]
+  },
+  {
+    "id": "pilates_reformer",
+    "name": "Reformer pilates",
+    "category": "Mobilite",
+    "met": 3.0,
+    "caloriesPerHour70Kg": 210,
+    "intensity": "moderate",
+    "keywords": ["reformer", "reformer pilates", "pilates"]
+  },
+  {
+    "id": "tai_chi",
+    "name": "Tai Chi / Qi Gong",
+    "category": "Mobilite",
+    "met": 3.3,
+    "caloriesPerHour70Kg": 231,
+    "intensity": "moderate",
+    "keywords": ["tai chi", "qi gong", "mobilite"]
+  },
+  {
+    "id": "dance_slow",
+    "name": "Dans - yavaş tempo",
+    "category": "Dans",
+    "met": 3.0,
+    "caloriesPerHour70Kg": 210,
+    "intensity": "moderate",
+    "keywords": ["dans", "yavaş dans", "dance"]
+  },
+  {
+    "id": "dance_general",
+    "name": "Dans - genel",
+    "category": "Dans",
+    "met": 4.5,
+    "caloriesPerHour70Kg": 315,
+    "intensity": "moderate",
+    "keywords": ["dans", "sosyal dans", "dance"]
+  },
+  {
+    "id": "dance_fast",
+    "name": "Dans - yüksek tempo",
+    "category": "Dans",
+    "met": 7.8,
+    "caloriesPerHour70Kg": 546,
+    "intensity": "vigorous",
+    "keywords": ["dans", "hızlı dans", "dance fast"]
+  },
+  {
+    "id": "zumba",
+    "name": "Zumba",
+    "category": "Dans",
+    "met": 6.5,
+    "caloriesPerHour70Kg": 455,
+    "intensity": "vigorous",
+    "keywords": ["zumba", "dans", "kardiyo dans"]
+  },
+  {
+    "id": "ballet",
+    "name": "Bale",
+    "category": "Dans",
+    "met": 5.0,
+    "caloriesPerHour70Kg": 350,
+    "intensity": "moderate",
+    "keywords": ["bale", "ballet", "dans"]
+  },
+  {
+    "id": "folk_dance",
+    "name": "Halk oyunları / folklor",
+    "category": "Dans",
+    "met": 4.5,
+    "caloriesPerHour70Kg": 315,
+    "intensity": "moderate",
+    "keywords": ["halk oyunları", "folklor", "dans"]
+  },
+  {
+    "id": "swimming_recreational",
+    "name": "Yüzme - genel / serbest",
+    "category": "Yüzme",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["yüzme", "swimming", "serbest yüzme"]
+  },
+  {
+    "id": "swimming_freestyle_slow",
+    "name": "Yüzme - serbest stil yavaş",
+    "category": "Yüzme",
+    "met": 5.8,
+    "caloriesPerHour70Kg": 406,
+    "intensity": "moderate",
+    "keywords": ["yüzme", "serbest stil", "freestyle"]
+  },
+  {
+    "id": "swimming_freestyle_fast",
+    "name": "Yüzme - serbest stil hızlı",
+    "category": "Yüzme",
+    "met": 9.8,
+    "caloriesPerHour70Kg": 686,
+    "intensity": "vigorous",
+    "keywords": ["yüzme", "hızlı yüzme", "freestyle fast"]
+  },
+  {
+    "id": "swimming_breaststroke",
+    "name": "Yüzme - kurbağalama",
+    "category": "Yüzme",
+    "met": 10.3,
+    "caloriesPerHour70Kg": 721,
+    "intensity": "vigorous",
+    "keywords": ["kurbağalama", "breaststroke", "yüzme"]
+  },
+  {
+    "id": "swimming_backstroke",
+    "name": "Yüzme - sırtüstü",
+    "category": "Yüzme",
+    "met": 4.8,
+    "caloriesPerHour70Kg": 336,
+    "intensity": "moderate",
+    "keywords": ["sırtüstü", "backstroke", "yüzme"]
+  },
+  {
+    "id": "swimming_butterfly",
+    "name": "Yüzme - kelebek",
+    "category": "Yüzme",
+    "met": 13.8,
+    "caloriesPerHour70Kg": 966,
+    "intensity": "vigorous",
+    "keywords": ["kelebek", "butterfly", "yüzme"]
+  },
+  {
+    "id": "water_aerobics",
+    "name": "Su aerobiği",
+    "category": "Yüzme",
+    "met": 5.5,
+    "caloriesPerHour70Kg": 385,
+    "intensity": "moderate",
+    "keywords": ["su aerobiği", "water aerobics", "yüzme"]
+  },
+  {
+    "id": "aqua_jogging",
+    "name": "Suda koşu / aqua jogging",
+    "category": "Yüzme",
+    "met": 9.8,
+    "caloriesPerHour70Kg": 686,
+    "intensity": "vigorous",
+    "keywords": ["aqua jogging", "suda koşu", "su sporu"]
+  },
+  {
+    "id": "kayaking",
+    "name": "Kano / kayaking",
+    "category": "Su Sporları",
+    "met": 5.0,
+    "caloriesPerHour70Kg": 350,
+    "intensity": "moderate",
+    "keywords": ["kano", "kayak", "kayaking", "su sporu"]
+  },
+  {
+    "id": "rowing_water",
+    "name": "Kürek - suda",
+    "category": "Su Sporları",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["kürek", "rowing", "su sporu"]
+  },
+  {
+    "id": "stand_up_paddle",
+    "name": "Stand up paddle",
+    "category": "Su Sporları",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["sup", "stand up paddle", "paddle board"]
+  },
+  {
+    "id": "football_soccer_casual",
+    "name": "Futbol - halı saha / genel",
+    "category": "Takım Sporları",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["futbol", "halı saha", "soccer"]
+  },
+  {
+    "id": "football_soccer_competitive",
+    "name": "Futbol - rekabetçi",
+    "category": "Takım Sporları",
+    "met": 9.5,
+    "caloriesPerHour70Kg": 665,
+    "intensity": "vigorous",
+    "keywords": ["futbol", "maç", "rekabetçi futbol"]
+  },
+  {
+    "id": "basketball_game",
+    "name": "Basketbol - maç",
+    "category": "Takım Sporları",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["basketbol", "basketball", "maç"]
+  },
+  {
+    "id": "basketball_shooting",
+    "name": "Basketbol - şut çalışması",
+    "category": "Takım Sporları",
+    "met": 4.5,
+    "caloriesPerHour70Kg": 315,
+    "intensity": "moderate",
+    "keywords": ["basketbol", "şut", "basketball shooting"]
+  },
+  {
+    "id": "volleyball_general",
+    "name": "Voleybol - genel",
+    "category": "Takım Sporları",
+    "met": 4.0,
+    "caloriesPerHour70Kg": 280,
+    "intensity": "moderate",
+    "keywords": ["voleybol", "volleyball"]
+  },
+  {
+    "id": "volleyball_competitive",
+    "name": "Voleybol - rekabetçi",
+    "category": "Takım Sporları",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["voleybol", "maç", "rekabetçi voleybol"]
+  },
+  {
+    "id": "beach_volleyball",
+    "name": "Plaj voleybolu",
+    "category": "Takım Sporları",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["plaj voleybolu", "beach volleyball"]
+  },
+  {
+    "id": "handball",
+    "name": "Hentbol",
+    "category": "Takım Sporları",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["hentbol", "handball"]
+  },
+  {
+    "id": "rugby",
+    "name": "Rugby",
+    "category": "Takım Sporları",
+    "met": 8.3,
+    "caloriesPerHour70Kg": 581,
+    "intensity": "vigorous",
+    "keywords": ["rugby", "takım sporu"]
+  },
+  {
+    "id": "tennis_doubles",
+    "name": "Tenis - çiftler",
+    "category": "Raket Sporları",
+    "met": 4.5,
+    "caloriesPerHour70Kg": 315,
+    "intensity": "moderate",
+    "keywords": ["tenis", "çiftler tenis", "tennis doubles"]
+  },
+  {
+    "id": "tennis_singles",
+    "name": "Tenis - tekler",
+    "category": "Raket Sporları",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["tenis", "tekler tenis", "tennis singles"]
+  },
+  {
+    "id": "table_tennis",
+    "name": "Masa tenisi",
+    "category": "Raket Sporları",
+    "met": 4.0,
+    "caloriesPerHour70Kg": 280,
+    "intensity": "moderate",
+    "keywords": ["masa tenisi", "ping pong", "table tennis"]
+  },
+  {
+    "id": "badminton_social",
+    "name": "Badminton - sosyal",
+    "category": "Raket Sporları",
+    "met": 5.5,
+    "caloriesPerHour70Kg": 385,
+    "intensity": "moderate",
+    "keywords": ["badminton", "raket"]
+  },
+  {
+    "id": "badminton_competitive",
+    "name": "Badminton - rekabetçi",
+    "category": "Raket Sporları",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["badminton", "rekabetçi badminton"]
+  },
+  {
+    "id": "squash",
+    "name": "Squash",
+    "category": "Raket Sporları",
+    "met": 7.3,
+    "caloriesPerHour70Kg": 511,
+    "intensity": "vigorous",
+    "keywords": ["squash", "raket sporu"]
+  },
+  {
+    "id": "padel",
+    "name": "Padel",
+    "category": "Raket Sporları",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["padel", "raket sporu"]
+  },
+  {
+    "id": "boxing_punching_bag",
+    "name": "Boks - kum torbası",
+    "category": "Dövüş Sporları",
+    "met": 5.8,
+    "caloriesPerHour70Kg": 406,
+    "intensity": "moderate",
+    "keywords": ["boks", "kum torbası", "boxing bag"]
+  },
+  {
+    "id": "boxing_sparring",
+    "name": "Boks - sparring",
+    "category": "Dövüş Sporları",
+    "met": 9.0,
+    "caloriesPerHour70Kg": 630,
+    "intensity": "vigorous",
+    "keywords": ["boks", "sparring", "boxing"]
+  },
+  {
+    "id": "kickboxing",
+    "name": "Kickboks",
+    "category": "Dövüş Sporları",
+    "met": 7.3,
+    "caloriesPerHour70Kg": 511,
+    "intensity": "vigorous",
+    "keywords": ["kickboks", "kickboxing", "dövüş sporu"]
+  },
+  {
+    "id": "martial_arts_moderate",
+    "name": "Dövüş sporları - orta tempo",
+    "category": "Dövüş Sporları",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["dövüş sporları", "martial arts"]
+  },
+  {
+    "id": "martial_arts_vigorous",
+    "name": "Dövüş sporları - yüksek tempo",
+    "category": "Dövüş Sporları",
+    "met": 10.3,
+    "caloriesPerHour70Kg": 721,
+    "intensity": "vigorous",
+    "keywords": ["dövüş sporları", "karate", "taekwondo", "martial arts"]
+  },
+  {
+    "id": "judo",
+    "name": "Judo",
+    "category": "Dövüş Sporları",
+    "met": 10.3,
+    "caloriesPerHour70Kg": 721,
+    "intensity": "vigorous",
+    "keywords": ["judo", "dövüş sporu"]
+  },
+  {
+    "id": "karate",
+    "name": "Karate",
+    "category": "Dövüş Sporları",
+    "met": 10.3,
+    "caloriesPerHour70Kg": 721,
+    "intensity": "vigorous",
+    "keywords": ["karate", "dövüş sporu"]
+  },
+  {
+    "id": "taekwondo",
+    "name": "Taekwondo",
+    "category": "Dövüş Sporları",
+    "met": 10.3,
+    "caloriesPerHour70Kg": 721,
+    "intensity": "vigorous",
+    "keywords": ["taekwondo", "dövüş sporu"]
+  },
+  {
+    "id": "skiing_downhill_light",
+    "name": "Kayak - hafif tempo",
+    "category": "Outdoor Sporlar",
+    "met": 5.3,
+    "caloriesPerHour70Kg": 371,
+    "intensity": "moderate",
+    "keywords": ["kayak", "ski", "skiing"]
+  },
+  {
+    "id": "skiing_downhill_moderate",
+    "name": "Kayak - orta tempo",
+    "category": "Outdoor Sporlar",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["kayak", "skiing", "orta tempo kayak"]
+  },
+  {
+    "id": "skiing_cross_country",
+    "name": "Kros kayağı",
+    "category": "Outdoor Sporlar",
+    "met": 9.0,
+    "caloriesPerHour70Kg": 630,
+    "intensity": "vigorous",
+    "keywords": ["kros kayağı", "cross country skiing"]
+  },
+  {
+    "id": "snowboarding",
+    "name": "Snowboard",
+    "category": "Outdoor Sporlar",
+    "met": 5.3,
+    "caloriesPerHour70Kg": 371,
+    "intensity": "moderate",
+    "keywords": ["snowboard", "snowboarding"]
+  },
+  {
+    "id": "ice_skating",
+    "name": "Buz pateni",
+    "category": "Outdoor Sporlar",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["buz pateni", "ice skating"]
+  },
+  {
+    "id": "roller_skating",
+    "name": "Paten / roller skating",
+    "category": "Outdoor Sporlar",
+    "met": 7.0,
+    "caloriesPerHour70Kg": 490,
+    "intensity": "vigorous",
+    "keywords": ["paten", "roller skating", "kaykay"]
+  },
+  {
+    "id": "skateboarding",
+    "name": "Kaykay",
+    "category": "Outdoor Sporlar",
+    "met": 5.0,
+    "caloriesPerHour70Kg": 350,
+    "intensity": "moderate",
+    "keywords": ["kaykay", "skateboard", "skateboarding"]
+  },
+  {
+    "id": "rock_climbing",
+    "name": "Tırmanış",
+    "category": "Diğer Sporlar",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["tırmanış", "climbing", "rock climbing"]
+  },
+  {
+    "id": "indoor_climbing",
+    "name": "Kapalı alan tırmanışı",
+    "category": "Diğer Sporlar",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["tırmanış", "indoor climbing", "bouldering"]
+  },
+  {
+    "id": "bowling",
+    "name": "Bowling",
+    "category": "Diğer Sporlar",
+    "met": 3.0,
+    "caloriesPerHour70Kg": 210,
+    "intensity": "moderate",
+    "keywords": ["bowling"]
+  },
+  {
+    "id": "golf_cart",
+    "name": "Golf - araçla",
+    "category": "Diğer Sporlar",
+    "met": 3.5,
+    "caloriesPerHour70Kg": 245,
+    "intensity": "moderate",
+    "keywords": ["golf", "golf cart"]
+  },
+  {
+    "id": "golf_walking",
+    "name": "Golf - yürüyerek",
+    "category": "Diğer Sporlar",
+    "met": 4.3,
+    "caloriesPerHour70Kg": 301,
+    "intensity": "moderate",
+    "keywords": ["golf", "yürüyerek golf"]
+  },
+  {
+    "id": "horseback_riding",
+    "name": "Ata binme",
+    "category": "Diğer Sporlar",
+    "met": 5.5,
+    "caloriesPerHour70Kg": 385,
+    "intensity": "moderate",
+    "keywords": ["ata binme", "binicilik", "horse riding"]
+  },
+  {
+    "id": "archery",
+    "name": "Okçuluk",
+    "category": "Diğer Sporlar",
+    "met": 4.3,
+    "caloriesPerHour70Kg": 301,
+    "intensity": "moderate",
+    "keywords": ["okçuluk", "archery"]
+  },
+  {
+    "id": "fencing",
+    "name": "Eskrim",
+    "category": "Diğer Sporlar",
+    "met": 6.0,
+    "caloriesPerHour70Kg": 420,
+    "intensity": "vigorous",
+    "keywords": ["eskrim", "fencing"]
+  },
+  {
+    "id": "gymnastics",
+    "name": "Jimnastik",
+    "category": "Diğer Sporlar",
+    "met": 3.8,
+    "caloriesPerHour70Kg": 266,
+    "intensity": "moderate",
+    "keywords": ["jimnastik", "gymnastics"]
+  },
+  {
+    "id": "frisbee_general",
+    "name": "Frizbi",
+    "category": "Diğer Sporlar",
+    "met": 3.0,
+    "caloriesPerHour70Kg": 210,
+    "intensity": "moderate",
+    "keywords": ["frizbi", "frisbee"]
+  },
+  {
+    "id": "ultimate_frisbee",
+    "name": "Ultimate frisbee",
+    "category": "Diğer Sporlar",
+    "met": 8.0,
+    "caloriesPerHour70Kg": 560,
+    "intensity": "vigorous",
+    "keywords": ["ultimate frisbee", "frizbi"]
+  },
+  {
+    "id": "cleaning_general",
+    "name": "Ev temizliği - genel",
+    "category": "Aktif Yaşam",
+    "met": 3.3,
+    "caloriesPerHour70Kg": 231,
+    "intensity": "moderate",
+    "keywords": ["temizlik", "ev temizliği", "cleaning"]
+  },
+  {
+    "id": "vacuuming",
+    "name": "Elektrik süpürgesiyle temizlik",
+    "category": "Aktif Yaşam",
+    "met": 3.3,
+    "caloriesPerHour70Kg": 231,
+    "intensity": "moderate",
+    "keywords": ["süpürge", "elektrik süpürgesi", "vacuuming"]
+  },
+  {
+    "id": "mopping",
+    "name": "Yer silme",
+    "category": "Aktif Yaşam",
+    "met": 3.5,
+    "caloriesPerHour70Kg": 245,
+    "intensity": "moderate",
+    "keywords": ["yer silme", "mop", "temizlik"]
+  },
+  {
+    "id": "gardening_general",
+    "name": "Bahçe işleri - genel",
+    "category": "Aktif Yaşam",
+    "met": 4.0,
+    "caloriesPerHour70Kg": 280,
+    "intensity": "moderate",
+    "keywords": ["bahçe", "bahçe işi", "gardening"]
+  },
+  {
+    "id": "carrying_groceries",
+    "name": "Alışveriş poşeti taşıma",
+    "category": "Aktif Yaşam",
+    "met": 4.5,
+    "caloriesPerHour70Kg": 315,
+    "intensity": "moderate",
+    "keywords": ["poşet taşıma", "alışveriş", "yük taşıma"]
+  },
+  {
+    "id": "moving_boxes",
+    "name": "Koli / eşya taşıma",
+    "category": "Aktif Yaşam",
+    "met": 5.8,
+    "caloriesPerHour70Kg": 406,
+    "intensity": "moderate",
+    "keywords": ["koli taşıma", "eşya taşıma", "moving boxes"]
+  }
+]

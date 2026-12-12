@@ -1,0 +1,12 @@
+{
+  "name": "evita-firestore-rules-tests",
+  "private": true,
+  "description": "firestore.rules için emülatör testleri",
+  "scripts": {
+    "test": "firebase emulators:exec --only firestore --project demo-evita \"node --test rules.test.js\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.5.0"
+  }
+}

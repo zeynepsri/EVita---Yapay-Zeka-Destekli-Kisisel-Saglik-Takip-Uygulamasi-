@@ -1,0 +1,9 @@
+# Bu dosyayı android/key.properties adıyla kopyalayıp doldurun.
+# key.properties ve .jks dosyaları android/.gitignore ile depodan dışlanır.
+#
+# Anahtar oluşturmak için (bir kez):
+#   keytool -genkey -v -keystore $env:USERPROFILE\evita-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storePassword=
+keyPassword=
+keyAlias=upload
+storeFile=C:/Users/KULLANICI/evita-upload.jks

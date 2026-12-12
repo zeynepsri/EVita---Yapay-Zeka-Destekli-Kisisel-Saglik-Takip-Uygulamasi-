@@ -1,0 +1,192 @@
+rules_version = '2';
+
+// Evita Firestore güvenlik kuralları
+//
+// - Her kullanıcı yalnızca kendi users/{uid} belgesine ve altındaki
+//   dailyRecords / meals / items / workouts verisine erişebilir.
+// - Kullanıcı belgesi dışındaki veri için e-posta doğrulaması zorunludur.
+// - 'role' alanı istemciden belirlenemez ya da değiştirilemez.
+// - Sayısal alanlar lib/services/input_limits.dart ile AYNI aralıklarda
+//   doğrulanır; biri değişirse diğeri de güncellenmelidir.
+// - aiUsage (yapay zeka kotası) yalnızca Cloud Functions (Admin SDK) tarafından
+//   yazılır; istemciye tamamen kapalıdır (en alttaki "diğer her şey" kuralı).
+//
+// Yayınlamak için: firebase deploy --only firestore:rules
+// Test için:       cd firestore-tests && npm test
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Yardımcılar ----------
+
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isOwner(userId) && request.auth.token.email_verified == true;
+    }
+
+    function isNum(v, lo, hi) {
+      return v is number && v >= lo && v <= hi;
+    }
+
+    function optNum(v, lo, hi) {
+      return v == null || isNum(v, lo, hi);
+    }
+
+    function isStr(v, minLen, maxLen) {
+      return v is string && v.size() >= minLen && v.size() <= maxLen;
+    }
+
+    function optStr(v, maxLen) {
+      return v == null || isStr(v, 0, maxLen);
+    }
+
+    function validDateId(dateId) {
+      return dateId.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function validMealType(mealType) {
+      return mealType in ['Sabah', 'Öğle', 'Akşam', 'Ara Öğün'];
+    }
+
+    // ---------- Kullanıcı belgesi ----------
+
+    function validProfile(p) {
+      return p is map
+        && p.keys().hasOnly(['name', 'heightCm', 'weightKg', 'age', 'gender'])
+        && optStr(p.get('name', null), 60)
+        && optStr(p.get('gender', null), 20)
+        && optNum(p.get('heightCm', null), 50, 260)
+        && optNum(p.get('weightKg', null), 20, 400)
+        && optNum(p.get('age', null), 13, 120);
+    }
+
+    function validGoals(g) {
+      return g is map
+        && g.keys().hasOnly([
+          'dailyStepGoal', 'dailyWaterGoalMl', 'dailyCalorieGoal',
+          'dailyProteinGoal', 'dailyCarbGoal', 'dailyFatGoal'
+        ])
+        && optNum(g.get('dailyStepGoal', null), 1, 100000)
+        && optNum(g.get('dailyWaterGoalMl', null), 1, 10000)
+        && optNum(g.get('dailyCalorieGoal', null), 1, 10000)
+        && optNum(g.get('dailyProteinGoal', null), 0, 1000)
+        && optNum(g.get('dailyCarbGoal', null), 0, 1000)
+        && optNum(g.get('dailyFatGoal', null), 0, 1000);
+    }
+
+    function validUserDoc(d) {
+      return d.keys().hasOnly(['email', 'role', 'createdAt', 'profile', 'goals'])
+        && d.role == 'member'
+        && validProfile(d.get('profile', {}))
+        && validGoals(d.get('goals', {}));
+    }
+
+    // ---------- Günlük kayıt ve alt belgeler ----------
+
+    function validTotal(v) {
+      return isNum(v, 0, 10000000);
+    }
+
+    function validDailyRecord(d, dateId) {
+      return d.keys().hasOnly([
+          'date', 'totalCalories', 'totalProtein', 'totalCarbs', 'totalFat',
+          'stepCount', 'burnedCalories', 'waterMl', 'manualWaterMl',
+          'createdAt', 'updatedAt'
+        ])
+        && d.get('date', dateId) == dateId
+        && validTotal(d.get('totalCalories', 0))
+        && validTotal(d.get('totalProtein', 0))
+        && validTotal(d.get('totalCarbs', 0))
+        && validTotal(d.get('totalFat', 0))
+        && validTotal(d.get('burnedCalories', 0))
+        && validTotal(d.get('waterMl', 0))
+        && optNum(d.get('stepCount', null), 0, 200000)
+        && isNum(d.get('manualWaterMl', 0), 0, 20000);
+    }
+
+    function validMealItem(d) {
+      return d.keys().hasOnly([
+          'foodId', 'foodName', 'unitName', 'grams', 'amountUnit', 'itemType',
+          'hydrationMl', 'calories', 'protein', 'carbs', 'fat', 'amountLabel',
+          'createdAt'
+        ])
+        && d.keys().hasAll([
+          'foodId', 'foodName', 'unitName', 'grams',
+          'calories', 'protein', 'carbs', 'fat', 'createdAt'
+        ])
+        && isStr(d.foodId, 1, 100)
+        && isStr(d.foodName, 1, 100)
+        && isStr(d.unitName, 0, 100)
+        && optStr(d.get('amountUnit', null), 100)
+        && optStr(d.get('itemType', null), 100)
+        && optStr(d.get('amountLabel', null), 100)
+        && isNum(d.grams, 0.01, 30000)
+        && isNum(d.get('hydrationMl', 0), 0, 30000)
+        && isNum(d.calories, 0, 20000)
+        && isNum(d.protein, 0, 3000)
+        && isNum(d.carbs, 0, 3000)
+        && isNum(d.fat, 0, 3000)
+        && d.createdAt == request.time;
+    }
+
+    function validWorkout(d) {
+      return d.keys().hasOnly(['workoutName', 'durationMinutes', 'burnedCalories', 'createdAt'])
+        && d.keys().hasAll(['workoutName', 'durationMinutes', 'burnedCalories', 'createdAt'])
+        && isStr(d.workoutName, 1, 100)
+        && isNum(d.durationMinutes, 1, 1500)
+        && isNum(d.burnedCalories, 0, 20000)
+        && d.createdAt == request.time;
+    }
+
+    // ---------- Eşleşmeler ----------
+
+    match /users/{userId} {
+      allow read, delete: if isOwner(userId);
+
+      // Kayıt sırasında (e-posta doğrulanmadan önce) oluşturulabilir.
+      allow create: if isOwner(userId)
+                    && validUserDoc(request.resource.data)
+                    && request.resource.data.email == request.auth.token.email
+                    && request.resource.data.createdAt == request.time;
+
+      // Yalnızca profile ve goals değişebilir; role, email, createdAt sabit.
+      allow update: if isOwner(userId)
+                    && request.resource.data.diff(resource.data)
+                         .affectedKeys().hasOnly(['profile', 'goals'])
+                    && validUserDoc(request.resource.data);
+
+      // Alt koleksiyonlar tek tek eşlenir. Burada recursive wildcard
+      // ({document=**}) KULLANILMAZ: v2 kurallarında o kalıp users/{userId}
+      // belgesinin kendisini de kapsar ve yukarıdaki rol korumasını delerdi.
+      match /dailyRecords/{dateId} {
+        allow read, delete: if isVerifiedOwner(userId);
+        allow create, update: if isVerifiedOwner(userId)
+                              && validDateId(dateId)
+                              && validDailyRecord(request.resource.data, dateId);
+
+        match /meals/{mealType}/items/{itemId} {
+          allow read, delete: if isVerifiedOwner(userId);
+          allow create: if isVerifiedOwner(userId)
+                        && validDateId(dateId)
+                        && validMealType(mealType)
+                        && validMealItem(request.resource.data);
+        }
+
+        match /workouts/{workoutId} {
+          allow read, delete: if isVerifiedOwner(userId);
+          allow create: if isVerifiedOwner(userId)
+                        && validDateId(dateId)
+                        && validWorkout(request.resource.data);
+        }
+      }
+    }
+
+    // Diğer her şey kapalı (aiUsage dahil).
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

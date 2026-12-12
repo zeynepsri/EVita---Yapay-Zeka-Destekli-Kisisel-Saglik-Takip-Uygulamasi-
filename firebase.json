@@ -1,0 +1,43 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "evita-e8915",
+          "appId": "1:682243905821:android:3997c941e251b93aa529f4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "evita-e8915",
+          "configurations": {
+            "android": "1:682243905821:android:3997c941e251b93aa529f4",
+            "ios": "1:682243905821:ios:32173f8382e31fe1a529f4",
+            "macos": "1:682243905821:ios:32173f8382e31fe1a529f4",
+            "web": "1:682243905821:web:9f9170c5c7da1690a529f4",
+            "windows": "1:682243905821:web:ef63bab9cd2db915a529f4"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "runtime": "nodejs22",
+      "ignore": ["node_modules", ".git", "test", "*.log", ".secret.local"]
+    }
+  ],
+  "emulators": {
+    "auth": { "port": 9099 },
+    "firestore": { "port": 8080 },
+    "functions": { "port": 5001 },
+    "ui": { "enabled": false },
+    "singleProjectMode": true
+  }
+}
