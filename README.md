@@ -1,49 +1,31 @@
-<div align="center">
+# EVita
 
-# 💜 EVita
+EVita; öğünleri, içilen suyu ve egzersizi tek yerde tuttuğum, içinde küçük bir yapay zekâ asistanı olan bir Flutter uygulaması. Asistan genel bir sohbet botu gibi değil, kullanıcının o gün girdiği kayıtlara bakarak cevap veriyor: ne yediğini, hedefini, kaç kalori yaktığını biliyor.
 
-**Beslenme, su ve egzersiz takibini tek ekranda toplayan, yapay zekâ destekli kişisel sağlık asistanı**
+<p>
+  <img src="docs/images/06-ana-sayfa.jpg" width="230" alt="Ana sayfa: günlük kalori ve makro özeti" />
+  <img src="docs/images/07-ana-sayfa-koyu.jpg" width="230" alt="Ana sayfa, koyu tema" />
+  <img src="docs/images/23-ai-ogun-onerisi.jpg" width="230" alt="EVita AI öğün önerisi" />
+</p>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Cloud Functions](https://img.shields.io/badge/Cloud%20Functions-Node.js%2022-339933?logo=nodedotjs&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?logo=googlegemini&logoColor=white)
+**Kullandıklarım:** Flutter / Dart, Firebase (Auth, Firestore, Cloud Functions), Google Gemini
 
-<img src="docs/images/06-ana-sayfa.jpg" width="230" alt="Ana sayfa: günlük kalori ve makro özeti" />
-&nbsp;
-<img src="docs/images/07-ana-sayfa-koyu.jpg" width="230" alt="Ana sayfa, koyu tema" />
-&nbsp;
-<img src="docs/images/23-ai-ogun-onerisi.jpg" width="230" alt="EVita AI öğün önerisi" />
+> Not: Firebase yapılandırma dosyaları ve API anahtarları repoda yok. Yani projeyi klonlayıp direkt çalıştıramazsınız; repo daha çok kodu ve nasıl kurduğumu göstermek için burada.
 
-</div>
+## Uygulamada neler var
 
----
+- **Hesap:** E-posta ile kayıt ve giriş. E-posta doğrulanmadan uygulamaya girilmiyor, şifre sıfırlama da var.
+- **Beslenme:** Sabah, öğle, akşam ve ara öğün için kayıt. 96 besin ve 24 tarif arasından arama yapılabiliyor; miktar gram olarak ya da dilim, avuç, kaşık gibi ölçülerle girilebiliyor. Kalori, protein, karbonhidrat ve yağ otomatik hesaplanıyor.
+- **Su:** Tek dokunuşla su ekleniyor. İçeceklerden gelen sıvı ayrıca hesaplanıyor, elle eklenen suyla üst üste sayılmıyor.
+- **Spor:** 15 kategoride 121 aktivite var. Yakılan kalori MET değeri × kilo × süre formülüyle hesaplanıyor. Günlük adım hedefi ve adım kaydı da tutuluyor.
+- **EVita AI:** Hedefe göre (kilo vermek, korumak ya da almak) öğün önerisi, günün beslenmesine dair kısa bir değerlendirme, tarif ve düşük tempolu spor önerileri.
+- **Profil:** Boy, kilo, yaş ve kalori/makro hedefleri.
+- **Geçmiş günler:** Tarihler arasında geri gidip eski kayıtlar görülebiliyor ve düzenlenebiliyor.
+- Açık tema, koyu tema ya da cihazın temasını takip etme seçeneği.
 
-> Bu depo, EVita'nın nasıl tasarlandığını ve geliştirildiğini göstermek için hazırlanmıştır. Firebase yapılandırma dosyaları ve API anahtarları depoda **bulunmaz**; bu nedenle uygulama klonlanıp olduğu gibi çalıştırılamaz.
+## Ekran görüntüleri
 
-## 📖 Proje Hakkında
-
-Beslenme takibi yapan uygulamaların çoğu ya yalnızca kalori sayar ya da yapay zekâyı kullanıcının verisinden kopuk, genel bir sohbet botu olarak sunar. EVita'da amaç, kullanıcının **o günkü gerçek kayıtlarına** (öğünler, makrolar, su, egzersiz, hedefler) bakarak öneri veren bir asistanı, sade bir takip deneyimiyle birleştirmekti.
-
-Uygulama; e-posta doğrulamalı hesap sistemi, Türkçe bir besin ve antrenman veritabanı, günlük özet ekranı ve **EVita AI** asistanından oluşur. Asistan sık sorulan soruları cihaz üzerinde kural tabanlı bir motorla anında yanıtlar; serbest sorular ise sunucu tarafındaki bir Cloud Function aracılığıyla Google Gemini'ye gider.
-
-## ✨ Özellikler
-
-| Alan | Neler var |
-|---|---|
-| 🔐 **Hesap** | E-posta ile kayıt ve giriş, zorunlu e-posta doğrulama, şifre sıfırlama |
-| 🍽️ **Beslenme** | Sabah / Öğle / Akşam / Ara Öğün kaydı; 96 besin ve 24 tarif içinde arama; gram, dilim, avuç, kaşık gibi ölçü seçenekleri; kalori, protein, karbonhidrat ve yağın otomatik hesabı |
-| 💧 **Su** | Tek dokunuşla su ekleme; içeceklerden gelen sıvı ayrıca hesaplanır, elle girilen suyla iki kez sayılmaz |
-| 🏃 **Spor** | 15 kategoride 121 aktivite; yakılan kalori MET değeri × kullanıcının kilosu × süre ile hesaplanır; adım hedefi ve günlük adım kaydı |
-| 🤖 **EVita AI** | Hedefe göre (kilo vermek / korumak / almak) öğün önerisi, günlük beslenme değerlendirmesi, tarif ve düşük tempolu spor önerileri |
-| 👤 **Profil** | Boy, kilo, yaş; kalori ve makro hedefleri |
-| 🎨 **Tema** | Açık, koyu ve cihaz temasını izleyen mod |
-| 📅 **Geçmiş** | Tarihler arasında gezinerek geçmiş günlerin kayıtlarını görme ve düzenleme |
-
-## 📱 Ekran Görüntüleri
-
-### Hesap ve oturum
+**Giriş, kayıt, şifre sıfırlama ve e-posta doğrulama**
 
 <p>
   <img src="docs/images/01-giris.jpg" width="190" alt="Giriş" />
@@ -52,9 +34,7 @@ Uygulama; e-posta doğrulamalı hesap sistemi, Türkçe bir besin ve antrenman v
   <img src="docs/images/04-eposta-dogrulama.jpg" width="190" alt="E-posta doğrulama" />
 </p>
 
-### Günlük özet ve beslenme
-
-İlk açılışta boş bir gün, öğün eklendikten sonra kalori halkası ve makro çubukları dolar.
+**Günlük özet ve beslenme.** Gün boşken ana sayfa böyle görünüyor; öğün ekledikçe kalori halkası ve makro çubukları doluyor.
 
 <p>
   <img src="docs/images/05-ana-sayfa-bos.jpg" width="190" alt="Boş gün" />
@@ -68,9 +48,7 @@ Uygulama; e-posta doğrulamalı hesap sistemi, Türkçe bir besin ve antrenman v
   <img src="docs/images/07-ana-sayfa-koyu.jpg" width="190" alt="Günlük özet, koyu tema" />
 </p>
 
-### Spor
-
-Antrenman listesi aranabilir; süre seçildikçe yakılan kalori, kullanıcının kilosuna göre anında güncellenir.
+**Spor.** Antrenman listesinde arama yapılabiliyor. Süreyi değiştirdikçe yakılan kalori kullanıcının kilosuna göre yeniden hesaplanıyor.
 
 <p>
   <img src="docs/images/13-antrenman-sec.jpg" width="190" alt="Antrenman seçimi" />
@@ -82,9 +60,7 @@ Antrenman listesi aranabilir; süre seçildikçe yakılan kalori, kullanıcını
   <img src="docs/images/12-spor-koyu.jpg" width="190" alt="Spor ekranı, koyu tema" />
 </p>
 
-### EVita AI
-
-Öğün sorularında asistan önce hedefi sorar, ardından o öğünde zaten yenenleri dikkate alarak alternatif sunar.
+**EVita AI.** Öğün önerisi istendiğinde asistan önce hedefi soruyor, sonra o öğünde yenmiş olanları da hesaba katarak öneri veriyor.
 
 <p>
   <img src="docs/images/21-ai-karsilama.jpg" width="190" alt="Asistan karşılama ekranı" />
@@ -96,7 +72,7 @@ Antrenman listesi aranabilir; süre seçildikçe yakılan kalori, kullanıcını
   <img src="docs/images/25-ai-koyu.jpg" width="190" alt="EVita AI, koyu tema" />
 </p>
 
-### Profil ve tema
+**Profil**
 
 <p>
   <img src="docs/images/17-profil.jpg" width="190" alt="Profil" />
@@ -105,26 +81,26 @@ Antrenman listesi aranabilir; süre seçildikçe yakılan kalori, kullanıcını
   <img src="docs/images/18-profil-koyu.jpg" width="190" alt="Profil, koyu tema" />
 </p>
 
-## 🏗️ Mimari
+## Nasıl çalışıyor
 
 ```mermaid
 flowchart LR
-    subgraph Cihaz["📱 Flutter uygulaması"]
-        UI["Ekranlar<br/>(giriş, ana sayfa, spor, profil, AI)"]
+    subgraph Cihaz["Flutter uygulaması"]
+        UI["Ekranlar"]
         FSvc["FirestoreService<br/>+ InputLimits"]
-        Engine["EvitaAiEngine<br/>kural tabanlı yerel motor"]
+        Engine["EvitaAiEngine<br/>(kural tabanlı)"]
         AISvc["EvitaAiService"]
-        JSON[("Yerel JSON<br/>besin + antrenman")]
+        JSON[("Besin + antrenman<br/>JSON")]
     end
 
-    subgraph Firebase["☁️ Firebase"]
-        Auth["Authentication<br/>e-posta doğrulama"]
-        FS[("Cloud Firestore<br/>güvenlik kuralları")]
-        CF["Cloud Function<br/>askEvita"]
-        SM["Secret Manager<br/>Gemini anahtarı"]
+    subgraph Firebase
+        Auth["Authentication"]
+        FS[("Firestore")]
+        CF["askEvita<br/>Cloud Function"]
+        SM["Secret Manager"]
     end
 
-    Gemini["Google Gemini API"]
+    Gemini["Gemini API"]
 
     UI --> FSvc --> FS
     UI --> Auth
@@ -137,14 +113,9 @@ flowchart LR
     CF --> Gemini
 ```
 
-### EVita AI soru akışı
+Asistana yazılan bir soru önce cihazdaki `EvitaAiEngine`'e gidiyor. Öğün önerisi, günün değerlendirmesi, hafif spor önerisi gibi sık gelen sorular burada cevaplanıyor; internete çıkmaya gerek kalmıyor ve aynı soruya her seferinde tutarlı bir cevap dönüyor. Motorun tanımadığı sorular (mesela tarif istekleri) günün özetiyle birlikte `askEvita` fonksiyonuna gönderiliyor. Fonksiyon oturumu, e-posta doğrulamasını, mesaj uzunluğunu ve kullanıcının kotasını kontrol ettikten sonra Gemini'yi sunucu tarafında çağırıyor. Modelin cevabı sadece ekranda gösteriliyor, hiçbir veriyi değiştirmiyor.
 
-1. Kullanıcının sorusu önce cihaz üzerindeki `EvitaAiEngine`'e gider. Öğün önerisi, günlük beslenme değerlendirmesi ve düşük tempolu spor gibi sık sorular burada, ağ isteği olmadan ve tutarlı biçimde yanıtlanır.
-2. Eşleşmeyen sorular (ör. tarif istekleri), günün özetiyle birlikte `askEvita` Cloud Function'ına gönderilir.
-3. Fonksiyon; oturumu, e-posta doğrulamasını, mesaj uzunluğunu ve kullanıcı başına kotayı kontrol eder, ardından Gemini'yi sunucu tarafında çağırır. Anahtar uygulamaya hiç girmez.
-4. Model çıktısı yalnızca ekranda gösterilir; hiçbir veriyi değiştirmez ya da işlem tetiklemez.
-
-### Firestore veri modeli
+Firestore'daki yapı şöyle:
 
 ```
 users/{uid}
@@ -157,78 +128,69 @@ users/{uid}
     burnedCalories, stepCount
     meals/{Sabah | Öğle | Akşam | Ara Öğün}/items/{id}
     workouts/{id}
-aiUsage/{uid}   # yapay zekâ günlük kotası; yalnızca Cloud Function yazar
+aiUsage/{uid}   # günlük AI kotası, sadece Cloud Function yazabiliyor
 ```
 
-## 🧠 Teknik Kararlar ve Öne Çıkan Detaylar
+## Geliştirirken aldığım bazı kararlar
 
-**Hibrit yapay zekâ: yerel motor + Gemini.** Her soruyu modele göndermek hem yavaş hem maliyetliydi; ayrıca "kahvaltıda ne yemeliyim?" gibi sorularda tutarsız cevaplar üretiyordu. Sık soruları kural tabanlı bir motora taşıdım: Türkçe karakterleri sadeleştirip anahtar kelimeye göre niyeti buluyor, hedefe ve o öğünde zaten yenenlere göre öneri üretiyor. Model yalnızca gerçekten serbest metin gereken yerde devreye giriyor.
+**Neden her soru Gemini'ye gitmiyor?** İlk başta bütün soruları modele gönderiyordum. Hem yavaştı hem de "kahvaltıda ne yesem?" gibi basit bir soruya her seferinde farklı, bazen alakasız cevaplar geliyordu. Sık gelen soruları kural tabanlı bir motora aldım. Motor Türkçe karakterleri sadeleştirip anahtar kelimelerden ne sorulduğunu çıkarıyor, kullanıcının hedefine ve o öğünde yediklerine göre öneri üretiyor. Gemini sadece gerçekten serbest metin gereken durumlarda devreye giriyor.
 
-**API anahtarı uygulamada değil, sunucuda.** İlk sürümde Gemini anahtarı `--dart-define` ile derlemeye gömülüyordu. Bu yöntemde anahtar APK'dan çıkarılabildiği için Gemini çağrısını bir Firebase Cloud Function'a (`functions/`) taşıdım. Anahtar Secret Manager'da duruyor. Fonksiyon kullanıcı başına günde 50 istek ve 3 saniyede 1 istek sınırı uyguluyor; sayaç, eş zamanlı isteklerin aynı hakkı iki kez kullanamaması için Firestore transaction'ı içinde düşülüyor.
+**API anahtarını uygulamadan çıkardım.** İlk sürümde Gemini anahtarını `--dart-define` ile derlemeye gömüyordum. Sonra anahtarın APK'dan çıkarılabileceğini fark edip çağrıyı bir Cloud Function'a (`functions/`) taşıdım; anahtar artık Secret Manager'da. Fonksiyon kullanıcı başına günde 50 istek ve 3 saniyede 1 istek sınırı koyuyor. Aynı anda gelen iki isteğin aynı hakkı kullanmaması için sayaç Firestore transaction'ı içinde düşülüyor.
 
-**Prompt enjeksiyonuna karşı yapı.** Sistem talimatı ayrı alanda (`systemInstruction`) gönderiliyor. Sohbet geçmişi düz metin olarak birleştirilmek yerine gerçek `user` / `model` rolleriyle iletiliyor; böylece kullanıcı "EVita AI: …" yazarak modelin önceki cevabını taklit edemiyor. Kullanıcı verisi `<uygulama_verisi>` etiketi içinde veri olarak işaretleniyor ve geçersiz roller sunucuda reddediliyor.
+**Prompt injection.** Sistem talimatını ayrı `systemInstruction` alanında gönderiyorum. Sohbet geçmişini tek bir metin olarak birleştirmek yerine gerçek `user` / `model` rolleriyle iletiyorum; böylece kullanıcı mesajına "EVita AI: …" yazarak modelin önceki cevabıymış gibi davranamıyor. Uygulamadan gelen veriler `<uygulama_verisi>` etiketi içinde gidiyor, geçersiz roller de sunucuda reddediliyor.
 
-**Güvenliği istemciye değil, kurallara bağlamak.** `firestore.rules` her kullanıcıyı yalnızca kendi verisiyle sınırlıyor. Kayıtta ya da profil güncellemesinde `role` alanı belirlenemiyor. Günlük veriler e-posta doğrulaması istiyor. Her alan tip ve aralık kontrolünden geçiyor; örneğin eksi kalori ya da 0 dakikalık antrenman reddediliyor. Aynı sınırlar uygulamada `InputLimits` içinde tutuluyor, böylece kullanıcı hatalı girişte anlaşılır bir mesaj görüyor. Geliştirme sırasında alt koleksiyonlar için kullanılan `{document=**}` kalıbının kullanıcı belgesinin kendisini de kapsadığını ve rol korumasını deldiğini emülatör testiyle tespit edip kuralları yeniden yapılandırdım.
+**Güvenlik kurallarda.** `firestore.rules` her kullanıcıyı sadece kendi verisine erişebilecek şekilde sınırlıyor. Kayıt sırasında ya da profil güncellerken `role` alanı değiştirilemiyor, günlük kayıtlar için e-postanın doğrulanmış olması gerekiyor ve her alan tip/aralık kontrolünden geçiyor (eksi kalori ya da 0 dakikalık antrenman kabul edilmiyor). Aynı sınırları uygulamada `InputLimits` içinde de tuttum ki kullanıcı yanlış bir şey girdiğinde anlaşılır bir mesaj görsün. Bu kısımda bir hatayı emülatör testleri sayesinde yakaladım: alt koleksiyonlar için yazdığım `{document=**}` kuralı kullanıcı belgesinin kendisini de kapsıyordu ve rol korumasını işe yaramaz hâle getiriyordu. Kuralları bu yüzden yeniden düzenledim.
 
-**Yarış durumuna karşı sıralı hesaplama.** Günlük toplamlar her ekleme ya da silmede alt koleksiyonlardan yeniden hesaplanıyor. Kullanıcı hızlıca arka arkaya su eklediğinde iki hesaplamanın birbirinin sonucunu ezmemesi için aynı gün belgesi üzerindeki işlemler bir kuyrukta sırayla çalıştırılıyor.
+**Üst üste gelen yazma işlemleri.** Günlük toplamlar her ekleme ya da silmede alt koleksiyonlardan baştan hesaplanıyor. Kullanıcı arka arkaya hızlıca su eklediğinde iki hesaplama birbirinin sonucunun üzerine yazabiliyordu. Bunu önlemek için aynı gün belgesine yapılan işlemleri bir kuyruğa koyup sırayla çalıştırıyorum.
 
-**Kaynaklı, Türkçe besin veritabanı.** 19 kategoride 96 besin, 304 ölçü seçeneği ve 24 tarif içeren JSON veritabanını USDA FoodData Central ve Türkiye Beslenme Rehberi (TÜBER 2022) değerlerini referans alarak hazırladım. Arama; besin adı, kategori ve takma adlar üzerinde Türkçe karakterlerden bağımsız çalışıyor, bu sayede "haslanmis" ya da "yumurta haşlama" yazmak da "Haşlanmış Yumurta"yı buluyor. Değerler ortalama değerlerdir ve uygulamada yalnızca bilgilendirme amacıyla kullanılır.
+**Besin veritabanı.** 19 kategoride 96 besin, 304 ölçü seçeneği ve 24 tariften oluşan JSON dosyasını USDA FoodData Central ve TÜBER 2022 (Türkiye Beslenme Rehberi) değerlerine bakarak kendim hazırladım. Arama Türkçe karakterlere takılmıyor; "haslanmis" ya da "yumurta haşlama" yazınca da "Haşlanmış Yumurta" çıkıyor. Değerler ortalama değerler, sadece bilgi amaçlı.
 
-**Hata mesajlarında bilgi sızdırmamak.** Kullanıcıya ham hata metni gösterilmiyor, ayrıntılar yalnızca debug modunda loglanıyor. Giriş ve şifre sıfırlama ekranları, girilen e-postanın kayıtlı olup olmadığını ele vermeyecek şekilde aynı mesajı gösteriyor. Sunucu logları istem ya da sağlık verisi içermiyor.
+**Hata mesajları.** Kullanıcıya ham hata metni göstermiyorum, ayrıntılar sadece debug modunda loglanıyor. Giriş ve şifre sıfırlama ekranları, girilen e-postanın kayıtlı olup olmadığını belli etmemek için her durumda aynı mesajı veriyor. Sunucu loglarına da prompt ya da sağlık verisi yazılmıyor.
 
-## 🛠️ Kullanılan Teknolojiler
-
-| Katman | Teknoloji |
-|---|---|
-| Mobil uygulama | Flutter, Dart 3.11, Material 3 |
-| Kimlik doğrulama | Firebase Authentication (e-posta / şifre, e-posta doğrulama) |
-| Veritabanı | Cloud Firestore + güvenlik kuralları |
-| Sunucu | Cloud Functions for Firebase (Node.js 22, callable function), Secret Manager |
-| Yapay zekâ | Google Gemini API (`gemini-2.5-flash`), kural tabanlı yerel motor |
-| Test | `flutter_test`, Node.js `node:test`, `@firebase/rules-unit-testing` + Firebase Emulator Suite |
-
-## 📂 Proje Yapısı
+## Klasör yapısı
 
 ```
 lib/
-├── main.dart                   # Firebase başlatma
+├── main.dart                   # Firebase'i başlatıyor
 ├── app.dart                    # MaterialApp, açık/koyu tema
-├── auth_gate.dart              # Oturum ve e-posta doğrulama durumuna göre yönlendirme
+├── auth_gate.dart              # Oturum ve e-posta doğrulamasına göre yönlendirme
 ├── pages/                      # Giriş, kayıt, doğrulama, şifre sıfırlama, ana sayfa, EVita AI
 ├── services/
-│   ├── firestore_service.dart  # Firestore okuma/yazma, günlük toplamların hesabı
-│   ├── input_limits.dart       # Girdi aralıkları (firestore.rules ile aynı)
-│   ├── evita_ai_engine.dart    # Cihaz üzerindeki kural tabanlı cevap motoru
-│   └── evita_ai_service.dart   # askEvita Cloud Function istemcisi
-└── theme/                      # Renk paleti ve tema
-assets/data/                    # Besin ve antrenman veritabanları (JSON)
-functions/                      # Cloud Function: Gemini proxy, kota, istek doğrulama
+│   ├── firestore_service.dart  # Firestore okuma/yazma, günlük toplamlar
+│   ├── input_limits.dart       # Girdi sınırları (firestore.rules ile aynı)
+│   ├── evita_ai_engine.dart    # Cihazdaki kural tabanlı motor
+│   └── evita_ai_service.dart   # askEvita istemcisi
+└── theme/                      # Renkler ve tema
+assets/data/                    # Besin ve antrenman verileri (JSON)
+functions/                      # Cloud Function: Gemini proxy, kota, istek kontrolü
 firestore.rules                 # Firestore güvenlik kuralları
 firestore-tests/                # Kuralların emülatör testleri
 test/                           # Flutter birim testleri
 ```
 
-## 🧪 Test ve Doğrulama
+Kullandığım sürümler: Flutter / Dart 3.11 (Material 3), Node.js 22, `gemini-2.5-flash`.
 
-| Kapsam | Test | Durum |
+## Testler
+
+| Ne test ediliyor | Komut | Sonuç |
 |---|---|---|
-| Yerel AI motoru, girdi sınırları, parola politikası, AI istek yükü | `flutter test` | ✅ 18 test geçiyor |
-| Cloud Function istek doğrulama ve kota mantığı | `cd functions && npm test` | ✅ 13 test geçiyor |
-| Firestore kuralları: başka kullanıcının verisi, rol yükseltme, aralık dışı değerler | `cd firestore-tests && npm test` (emülatör) | ✅ 18 test geçiyor |
-| `askEvita` uçtan uca: oturumsuz / doğrulanmamış / geçersiz istek / kota | Firebase Emulator Suite | ✅ elle doğrulandı |
-| Statik analiz | `flutter analyze` | ✅ sorun yok |
+| Yerel AI motoru, girdi sınırları, parola kuralları, AI istek içeriği | `flutter test` | 18 test geçiyor |
+| Cloud Function istek kontrolü ve kota | `cd functions && npm test` | 13 test geçiyor |
+| Firestore kuralları (başkasının verisine erişim, rol yükseltme, aralık dışı değerler) | `cd firestore-tests && npm test` (emülatörle) | 18 test geçiyor |
+| `askEvita` uçtan uca: oturum yok / e-posta doğrulanmamış / geçersiz istek / kota dolu | Firebase Emulator Suite | Elle denedim |
+| Statik analiz | `flutter analyze` | Uyarı yok |
 
-Arayüz akışları Android üzerinde elle denendi (yukarıdaki ekran görüntüleri); otomatik widget veya entegrasyon testi henüz yok.
+Arayüzü Android'de elle test ettim (ekran görüntüleri oradan). Widget veya entegrasyon testi henüz yazmadım.
 
-## 🚧 Bilinen Sınırlamalar ve Sonraki Adımlar
+## Eksikler ve yapmak istediklerim
 
-- **Su hatırlatması** şu an ana sayfadaki bir hatırlatma kartıdır; zamanlanmış bildirim (push / local notification) yoktur.
-- **Tema tercihi** uygulama kapatıldığında sıfırlanır; kalıcı hâle getirilmesi planlanıyor.
-- Giriş ekranındaki **"Beni hatırla"** seçeneği şimdilik görseldir. Oturum, Firebase Authentication tarafından zaten cihazda korunur.
-- `home_page.dart` tek dosyada büyüdü; beslenme, spor ve profil sekmelerinin ayrı widget'lara bölünmesi planlanıyor.
-- Firebase App Check eklenerek Cloud Function'ın yalnızca gerçek uygulamadan çağrılması sağlanabilir.
-- Besin veritabanı yerel JSON dosyasındadır; kullanıcıların kendi besinlerini ekleyebilmesi henüz desteklenmiyor.
+- Su hatırlatması şimdilik ana sayfadaki bir karttan ibaret, gerçek bir bildirim gönderilmiyor.
+- Tema tercihi uygulama kapanınca sıfırlanıyor, kaydedilmesi lazım.
+- Giriş ekranındaki "Beni hatırla" kutusu şu an bir işe yaramıyor; oturum zaten Firebase Auth tarafından cihazda tutuluyor.
+- `home_page.dart` fazla büyüdü. Beslenme, spor ve profil sekmelerini ayrı widget'lara bölmem gerekiyor.
+- Cloud Function'ın sadece gerçek uygulamadan çağrılabilmesi için Firebase App Check eklemeyi düşünüyorum.
+- Besinler yerel bir JSON dosyasında; kullanıcı kendi besinini ekleyemiyor.
 
-## ⚠️ Sorumluluk Reddi
+## Önemli not
 
-EVita bir tıbbi cihaz değildir ve tanı ya da tedavi önermez. Verilen öneriler genel bilgilendirme amaçlıdır; kronik hastalık, hamilelik, yeme bozukluğu gibi durumlarda bir doktora veya diyetisyene danışılmalıdır. Cihazda yanıtlanamayan sorular, günlük beslenme özeti ve profil bilgileriyle birlikte Google Gemini'ye gönderilir; kullanıcı bu konuda sohbet ekranında bilgilendirilir.
+EVita bir tıbbi cihaz değil; teşhis koymuyor, tedavi önermiyor. Öneriler genel bilgi amaçlı. Kronik bir rahatsızlık, hamilelik ya da yeme bozukluğu gibi durumlarda doktora veya diyetisyene danışmak gerekir. Cihazdaki motorun cevaplayamadığı sorular, günün beslenme özeti ve profil bilgileriyle birlikte Google Gemini'ye gönderiliyor; kullanıcı bu konuda sohbet ekranında bilgilendiriliyor.
